@@ -7,6 +7,7 @@ __pycache__/
 # Virtual Environment
 .venv/
 venv/
+env/
 
 # Jupyter
 .ipynb_checkpoints/
@@ -21,3 +22,10 @@ venv/
 # Operating System
 .DS_Store
 Thumbs.db
+
+# CatBoost generated files
+catboost_info/
+catboost_training.json
+events.out.tfevents*
+learn_error.tsv
+time_left.tsv
