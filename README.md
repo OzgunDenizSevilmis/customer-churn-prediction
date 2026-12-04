@@ -1,6 +1,8 @@
 # Customer Churn Prediction
 
-[English](#customer-churn-prediction) | [Türkçe](#müşteri-kaybı-tahmini)
+[English](#english) | [Türkçe](#turkce)
+
+<a id="english"></a>
 
 A machine learning project that predicts customer churn in the telecommunications industry using customer demographics, subscription details, service usage, and billing information.
 
@@ -288,6 +290,7 @@ Fırat University
 GitHub: [OzgunDenizSevilmis](https://github.com/OzgunDenizSevilmis)
 
 ---
+<a id="turkce"></a>
 
 # Müşteri Kaybı Tahmini (Customer Churn Prediction)
 
